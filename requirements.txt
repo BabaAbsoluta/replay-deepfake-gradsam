@@ -1,3 +1,37 @@
-#cuda==11.1
-librosa==0.9.1
-tensorboardX==2.5
+# Core version constraints — do not upgrade without testing
+# pip<24.1 required for omegaconf compatibility
+# numpy<1.24 required for fairseq compatibility
+# protobuf<3.20 required for fairseq compatibility
+# cython<3.0 required for fairseq compilation
+
+numpy<1.24
+protobuf<3.20
+Cython<3.0
+
+# PyTorch — install separately with CUDA flag, see README
+# pip install torch==1.13.1+cu117 torchaudio==0.13.1+cu117 \
+#     --extra-index-url https://download.pytorch.org/whl/cu117
+
+# fairseq — install separately after cython, see README
+# pip install fairseq
+
+# Audio processing
+librosa>=0.9.0
+soundfile>=0.11.0
+
+# Scientific computing
+scipy>=1.9.0
+scikit-learn>=1.1.0
+
+# Visualisation
+matplotlib>=3.5.0
+
+# Dereverberation
+nara_wpe>=0.9.0
+
+# Logging
+tensorboard>=2.10.0
+
+# Notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
